@@ -1,0 +1,23 @@
+{
+  "name": "twins",
+  "version": "1.0.0",
+  "description": "List identical files and the space their copies take",
+  "type": "module",
+  "bin": {
+    "twins": "src/cli.js"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bypasshubpremium/twins.git"
+  }
+}
